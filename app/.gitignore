@@ -1,0 +1,8 @@
+@"
+.gradle/
+.idea/
+build/
+*/build/
+local.properties
+*.iml
+"@ | Out-File -Encoding utf8 .gitignore
